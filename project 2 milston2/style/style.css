@@ -1,0 +1,32 @@
+.box-container{
+    border: 1px solid red;
+    display: flex;
+    justify-content: space-between;
+}
+
+.first-div{
+    height: 720px;
+    width: 510px;
+    background-color: aqua;
+    align-items: center;
+    justify-content: center;
+}
+
+.second-div{
+    height: 720px;
+    width: 800px;
+    background-color: red;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    text-align: center;
+}
+
+@media screen and (max-width:570px) {
+    .box-container{
+        flex-direction: column;
+    }
+    
+}
+    

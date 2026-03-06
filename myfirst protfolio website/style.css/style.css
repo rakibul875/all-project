@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+.work-sans{
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+.header-conteinar{
+    max-width: 1600px;
+    background-image: url('../new-year-new-me/images/banner/banner3.png');
+    background-repeat: no-repeat;   
+}
+.hiro{
+    width: 30%;
+    max-width: 525px;
+    text-align: end;
+    padding: 216px 230px 166px 845px;
+}
+.hiro h2{
+    font-size: 65px;
+    font-weight: bold;
+    margin: 0 auto;
+}
+.hiro p{
+    font-size: 16px;
+    line-height: 26px;
+    margin-top: 24px;
+    margin-left: 31px;
+    margin-top: 21px;
+    
+}
+.btn{
+    margin-top: 32px;
+    padding: 21px 25px 20px 26px;
+    border-radius: 5px;
+    background-color: #F15B22;
+}
+
+.contener2{
+    margin-top: 131px;
+}
+
+.contener-box{
+    width: 70%;
+    max-width: 1600px;
+    display: flex;
+    margin: 0 auto;
+    border: 1px solid black;
+}
+
+.tag{
+    border: 1px solid salmon;
+    margin-top: 239px;
+    margin-bottom: 87px;
+}
+
+.tag h2{
+    font-size: 40px;
+    font-weight: bold;
+}

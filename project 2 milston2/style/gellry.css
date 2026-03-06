@@ -1,0 +1,37 @@
+.container {
+    display: grid;
+    gap: 5px;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(6, 150px);
+}
+
+.container img {
+    width: 100%;
+    height: 100%;
+}
+
+.big-image {
+    grid-column: span 6;
+    grid-row: span 2;
+}
+
+.sort-image {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.gro-image {
+    grid-column: span 2;
+    grid-row: span 1;
+}
+
+.small-image {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+
+@media screen and (max-width: 570px) {
+    .container{
+        display: block;
+    }
+}
